@@ -8,7 +8,7 @@
 
 I try here to list the steps you need to follow in order to install DyNet on Windows with al least pain as possible.
 
-1) Verify Visual STudio 2015 in installed. If not, please install it. You can always download the community edition. 
+1) Verify Visual Studio 2015 in installed. If not, please install it. You can always download the community edition. 
 
 1.1) Verify you have the latest CUDA driver , version 8
 
