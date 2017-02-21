@@ -10,7 +10,7 @@ I try here to list the steps you need to follow in order to install DyNet on Win
 
 1) Verify Visual STudio 2015 in installed. If not, please install it. You can always download the community edition. 
 
-1.1) Verify you have the lates CUDA driver , version 8
+1.1) Verify you have the latest CUDA driver , version 8
 
 2) Download an Install CMake for windows. I tested it with 3.8.0 version.
 
