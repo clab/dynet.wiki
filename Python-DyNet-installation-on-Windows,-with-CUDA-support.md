@@ -6,7 +6,7 @@
 
 **Python installed with Anaconda in C:\Anaconda2**
 
-I try here to list the steps you need to follow in order to install DyNet on Windows with al least pain as possible.
+Here I try to list the steps you need to follow in order to install DyNet on Windows with as least pain as possible.
 
 1) Verify Visual Studio 2015 in installed. If not, please install it. You can always download the community edition. 
 
