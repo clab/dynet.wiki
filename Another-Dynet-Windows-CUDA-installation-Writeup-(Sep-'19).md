@@ -1,4 +1,4 @@
-_Previous Windows related instructions did not work on my setup, I suspect that changes to the installation code (setup.py) might also be at play. Capturing what worked for me._
+_Other instruction set for Windows/CUDA installation did not work on my setup, I suspect that changes to the installation code (setup.py) might also be at play. Capturing what worked for me._
 
 ## My environment
 * Physics: Thinkpad Carbon X1 G6 with Razor eGPU housing a RTX2070
