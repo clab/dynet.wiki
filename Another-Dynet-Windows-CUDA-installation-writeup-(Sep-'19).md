@@ -5,14 +5,14 @@ Rather than perform a thorough debug of the build/install logic to pinpoint exac
 The writeup below captures this.
 
 ## Environment
-* Physics: Thinkpad Carbon X1 G6 with Razor eGPU housing a RTX2070
+* Physics: Thinkpad Carbon X1 G6 with Razor eGPU (with an RTX2070)
 * OS: Windows 10 Enterprise (10.0.18362)
 * Visual Studio: Community 2015 with updates (installed with en_visual_studio_community_2015_with_update_3_x86_x64_web_installer_8922963)
 * CUDA: v10.0 (installed with cuda_10.0.130_win10_network.exe installer)
 * CUDNN: for CUDA v10.0 (downloaded cudnn-10.0-windows10-x64-v7.6.3.30.zip and copied files to CUDA folders per instructions)
 * Python: Anaconda3 2019.07
 * CMAKE:  v3.15.3 (installed with cmake-3.15.3-win64-x64 installer)
-* GIT BASH: I chose the installation option that adds all Linux utilities to my PATH 
+* GIT BASH: when installing choose the option that adds all Linux utilities to PATH 
 
 ## Preparations
 
