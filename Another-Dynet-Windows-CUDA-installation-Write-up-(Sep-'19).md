@@ -4,7 +4,7 @@ Rather than perform a thorough debug of the build/install logic to pinpoint exac
 
 The writeup below captures this.
 
-## My environment
+## Environment
 * Physics: Thinkpad Carbon X1 G6 with Razor eGPU housing a RTX2070
 * OS: Windows 10 Enterprise (10.0.18362)
 * Visual Studio: Community 2015 with updates (installed with en_visual_studio_community_2015_with_update_3_x86_x64_web_installer_8922963)
