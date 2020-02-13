@@ -21,7 +21,7 @@ Running from a `cmd` session I create a new conda environment and activate it. I
 ```bash
 conda create --name myenv python=3.7
 conda activate myenv
-pip install cython, numpy
+pip install cython numpy
 ```
 
 I clone this repository and then make two subtle changes to the setup.py file that can be seen [here](https://github.com/yyellin/dynet/compare/c64c86f7c12d579857dcfe210932a9852454d770..81d70254bcfc436b7ea1f784a49a558c81ce7fd3). The following sequence, run from the same `cmd` session (using the same conda environment), accomplishes this:
