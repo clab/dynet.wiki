@@ -19,7 +19,7 @@ The writeup below captures this.
 Running from a `cmd` session I create a new conda environment and activate it. I then install `numpy` and `cython` with standard `conda` commands:
 
 ```bash
-conda create --name myenv
+conda create --name myenv python=3.7
 conda activate myenv
 pip install cython, numpy
 ```
